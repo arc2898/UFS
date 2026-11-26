@@ -1,0 +1,26 @@
+# Zig generated caches and build output
+.zig-cache/
+zig-cache/
+zig-out/
+**/.zig-cache/
+**/zig-cache/
+**/zig-out/
+
+# Compiled artifacts
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+*.exe
+*.pdb
+*.sys
+*.efi
+*.wixobj
+*.msi
+
+# Local test images, logs, and generated verification output
+*.img
+*.log
+logs/
+perf_baseline.json
